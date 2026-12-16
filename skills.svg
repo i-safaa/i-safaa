@@ -128,7 +128,7 @@
 <rect x="1010" y="355" width="30" height="30" rx="4" fill="#161b22"/>
 <rect x="1050" y="355" width="30" height="30" rx="4" fill="#161b22"/>
 <rect x="1090" y="355" width="30" height="30" rx="4" fill="#161b22"/>
-<text x="40" y="427" font-size="21" fill="#e6edf3">Git & GitHub</text>
+<text x="40" y="427" font-size="21" fill="#e6edf3">Git &amp; GitHub</text>
 <rect class="f" x="330" y="407" width="30" height="30" rx="4" fill="#0e4429" style="animation-delay:1.50s"/>
 <rect class="f" x="370" y="407" width="30" height="30" rx="4" fill="#0e4429" style="animation-delay:1.57s"/>
 <rect class="f" x="410" y="407" width="30" height="30" rx="4" fill="#0e4429" style="animation-delay:1.64s"/>
