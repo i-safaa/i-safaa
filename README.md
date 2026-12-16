@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ibrahim Safaa Fadil
 
-<!--
-**i-safaa/i-safaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (2026) from the University of Basrah, College of Computer Science and Information Technology. I build database-driven applications with C#, .NET Windows Forms, and SQL Server, and I completed the first 18 courses of the Programming Advices roadmap (algorithms, data structures, OOP, C#, and databases).
 
-Here are some ideas to get you started:
+## Featured Project
+**UniLostFound — مفقودات الجامعة**: a live Arabic RTL lost-and-found platform for Iraqi universities, including production reference-data management covering 19 governorates, 123 universities, and 994 colleges.
+Website: https://basrahlost.runasp.net/site/index.html
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Desktop Projects
+Pharmacy, hotel, and hospital management systems, a chat application, patient admission, and POS systems — built with C# WinForms and SQL Server (CRUD, search, validation, parameterized queries, joins).
+
+## Skills
+C# · SQL Server · SQL · OOP · Data Structures · Algorithms · .NET Windows Forms · ADO.NET · Database Design · Data Cleaning · Flutter · ASP.NET Core · REST APIs
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/ibrahim-safaa-a1832126b
+Basra, Iraq — available immediately, including field rotation schedules.
