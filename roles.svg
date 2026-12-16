@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1188" height="110" viewBox="0 0 1188 110">
 <rect width="100%" height="100%" fill="#0d1117" rx="12"/>
 <style>.r{opacity:0;animation:rot 15s infinite}@keyframes rot{0%{opacity:0}3%,17%{opacity:1}20%,100%{opacity:0}} text{font-family:monospace}</style>
-<text class="r" x="594" y="68" text-anchor="middle" font-size="34" font-weight="bold" fill="#39d353" style="animation-delay:0s">&gt; Data & Master Data_</text>
+<text class="r" x="594" y="68" text-anchor="middle" font-size="34" font-weight="bold" fill="#39d353" style="animation-delay:0s">&gt; Data &amp; Master Data_</text>
 <text class="r" x="594" y="68" text-anchor="middle" font-size="34" font-weight="bold" fill="#39d353" style="animation-delay:3s">&gt; C# Developer_</text>
 <text class="r" x="594" y="68" text-anchor="middle" font-size="34" font-weight="bold" fill="#39d353" style="animation-delay:6s">&gt; SQL Server_</text>
 <text class="r" x="594" y="68" text-anchor="middle" font-size="34" font-weight="bold" fill="#39d353" style="animation-delay:9s">&gt; Database Applications_</text>
