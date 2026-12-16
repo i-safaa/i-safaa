@@ -1,3 +1,6 @@
+<p align="center"><img src="./hero.svg" alt="Ibrahim Safaa Fadil" width="100%"/></p>
+<p align="center"><img src="./photo.svg" alt="Ibrahim Safaa Fadil pixel portrait" width="260"/></p>
+
 # Ibrahim Safaa Fadil
 
 Computer Science graduate (2026) from the University of Basrah, College of Computer Science and Information Technology. I build database-driven applications with C#, .NET Windows Forms, and SQL Server, and I completed the first 18 courses of the Programming Advices roadmap (algorithms, data structures, OOP, C#, and databases).
