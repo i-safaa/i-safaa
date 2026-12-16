@@ -1,5 +1,8 @@
 <p align="center"><img src="./hero.svg" alt="Ibrahim Safaa Fadil" width="100%"/></p>
 <p align="center"><img src="./photo.svg" alt="Ibrahim Safaa Fadil pixel portrait" width="260"/></p>
+<p align="center"><img src="./roles.svg" alt="Roles" width="100%"/></p>
+<p align="center"><img src="./skills.svg" alt="Skills" width="100%"/></p>
+<p align="center"><img src="./projects.svg" alt="Projects" width="100%"/></p>
 
 # Ibrahim Safaa Fadil
 
