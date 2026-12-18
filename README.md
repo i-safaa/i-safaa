@@ -11,7 +11,7 @@ Computer Science graduate (2026) from the University of Basrah and a junior soft
 
 ### UniLostFound — مفقودات الجامعة
 
-An Arabic RTL university lost-and-found app that helps students report lost items, post found items, search listings, and receive updates. As founder and product lead, I lead product direction, requirements, user workflows, testing, and release decisions, and coordinate development of the Flutter mobile app, ASP.NET Core Web API, and SQL Server database.
+A university lost-and-found app that helps students report lost items, post found items, search listings, and receive updates. As founder and product lead, I lead product direction, requirements, user workflows, testing, and release decisions, and coordinate development of the Flutter mobile app, ASP.NET Core Web API, and SQL Server database.
 
 ### Desktop Applications
 
