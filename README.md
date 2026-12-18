@@ -15,7 +15,13 @@ An Arabic RTL university lost-and-found app that helps students report lost item
 
 ### Desktop Applications
 
-Six C# Windows Forms systems with SQL Server: hotel, hospital, and pharmacy management, patient admission, restaurant orders, and chat. See the pinned repositories below.
+Six C# Windows Forms systems with SQL Server. The strongest are:
+
+- [PharmacyManagementSystem](https://github.com/i-safaa/PharmacyManagementSystem) — pharmacy management
+- [HotelManagementSystem](https://github.com/i-safaa/HotelManagementSystem) — hotel management
+- [HospitalManagementSystem](https://github.com/i-safaa/HospitalManagementSystem) — hospital management
+
+Additional desktop systems for patient admission, restaurant orders, and chat are pinned below.
 
 ## Technologies
 
