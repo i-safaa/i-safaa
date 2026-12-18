@@ -17,13 +17,6 @@ An Arabic RTL university lost-and-found app that helps students report lost item
 
 Six C# Windows Forms systems with SQL Server: hotel, hospital, and pharmacy management, patient admission, restaurant orders, and chat. See the pinned repositories below.
 
-## Currently Developing
-
-- ASP.NET Core REST APIs and API security
-- Entity Framework Core
-- SOLID principles and clean software design
-- Flutter integration with published APIs
-
 ## Technologies
 
 C# · SQL Server · Flutter · ASP.NET Core API · Windows Forms · ADO.NET · Git · GitHub
