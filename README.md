@@ -25,7 +25,7 @@ Additional desktop systems for patient admission, restaurant orders, and chat ar
 
 ## Technologies
 
-C# · SQL Server · Flutter · ASP.NET Core API · Windows Forms · ADO.NET · Git · GitHub
+C# · SQL Server · Flutter · ASP.NET Core Web API · Windows Forms · ADO.NET · Git · GitHub
 
 ## Contact
 
