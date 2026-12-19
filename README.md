@@ -4,7 +4,7 @@ Computer Science graduate (2026) from the University of Basrah and a junior soft
 
 ## What I Build
 
-- Mobile apps with Flutter, backed by ASP.NET Core APIs and SQL Server
+- Mobile apps with Flutter, backed by ASP.NET Core Web API and SQL Server
 - Desktop database applications with C#, .NET Windows Forms, ADO.NET, and SQL Server
 
 ## Projects
