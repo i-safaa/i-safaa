@@ -1,6 +1,6 @@
 # Ibrahim Safaa Fadil
 
-Computer Science graduate (2026) from the University of Basrah and a junior software developer building mobile and desktop applications.
+Junior software developer building mobile and desktop applications.
 
 ## What I Build
 
@@ -26,7 +26,3 @@ Additional desktop systems for patient admission, restaurant orders, and chat ar
 ## Technologies
 
 C# · SQL Server · Flutter · ASP.NET Core Web API · Windows Forms · ADO.NET · Git · GitHub
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/ibrahim-safaa-a1832126b
